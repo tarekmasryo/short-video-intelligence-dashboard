@@ -59,7 +59,6 @@ class DashboardApp:
             APP_DIR / "short_video_dataset.csv",
             APP_DIR / "short_videos.csv",
             APP_DIR / "videos.csv",
-            Path("/mnt/data") / DEFAULT_MAIN_DATASET_FILENAME,
         ]
 
         st.sidebar.markdown("### Data configuration")
